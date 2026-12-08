@@ -40,7 +40,7 @@ As of 3 Dec 2026, ecommerce-price-monitor had 117 US online stores in its daily 
 | [job-postings-pipeline](https://github.com/siddharthkumarx/job-postings-pipeline) | Every open job at 1,500 US tech companies, collected daily into one clean table. |
 | [cross-store-price-comparison](https://github.com/siddharthkumarx/cross-store-price-comparison) | The same products compared across US online stores, matched by barcode, with the lowest price and the price gap. |
 | [scrapeplanner](https://github.com/siddharthkumarx/scrapeplanner) | Open-source command-line tool, published on PyPI: point it at a URL and it reports the cheapest polite way to collect that site's data. |
-| [scrapewatch](https://github.com/siddharthkumarx/scrapewatch) | A health and cost monitor for any web scraper: it stops bad data before it ships. Work in progress. |
+| [scrapewatch](https://github.com/siddharthkumarx/scrapewatch) | Free, open-source (MIT) Python library and CLI on PyPI: checks every scraper run, catches block and captcha pages that look like success, holds bad data back and shows the cost per usable record. |
 
 ## How the data stays reliable
 
@@ -52,7 +52,7 @@ As of 3 Dec 2026, ecommerce-price-monitor had 117 US online stores in its daily 
 
 ## Tools
 
-Python (async httpx) · Playwright · PostgreSQL · DuckDB · Docker Compose · Linux VPS · GitHub Actions CI · Cloudflare R2 · Google Sheets API · webhooks · Published Python package: [scrapeplanner (PyPI)](https://pypi.org/project/scrapeplanner/)
+Python (async httpx) · Playwright · PostgreSQL · DuckDB · Docker Compose · Linux VPS · GitHub Actions CI · Cloudflare R2 · Google Sheets API · webhooks · Published Python packages: [scrapeplanner](https://pypi.org/project/scrapeplanner/) and [scrapewatch](https://pypi.org/project/scrapewatch/) (PyPI)
 
 ## Contact
 
