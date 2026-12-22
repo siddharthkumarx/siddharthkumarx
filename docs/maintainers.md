@@ -1,7 +1,8 @@
 # Maintainers' notes
 
-This repository is the GitHub profile README of Siddharth Kumar: `README.md` and
-its picture `header.svg`. Contact on this profile is `siddharth@steadydata.co`.
+This repository is the GitHub profile README of Siddharth Kumar: `README.md`.
+Its picture and its numbers come from the public data of ecommerce-price-monitor and
+job-postings-pipeline, so they update with every daily run and are never typed here. Contact on this profile is `siddharth@steadydata.co`.
 
 ## Canvas rule (owner decision, 22 Nov 2026)
 
@@ -10,8 +11,9 @@ dark `#0B1416`, never transparent with dark text. Cards inside stay `#FFFFFF` wi
 border `#E2EAE8` and radius 14px. A screenshot of a white page is shown framed: the
 page as a card (radius 14, border `#E2EAE8`) on about 40 px of `#F3F8F7`.
 
-- `header.svg`: the first `<rect>` is the canvas (`#F3F8F7`); the three store
-  cards and the report row inside it stay `#FFFFFF`.
+- The README picture is `assets/hero.svg` of ecommerce-price-monitor (and
+  `hero-still.svg` for reduced motion); that repository's own canvas check covers it.
+  No picture is stored here.
 - Exceptions (none in this repository): website page backgrounds, favicon and
   app-icon tiles, the email-signature logo and the founder photo.
 
